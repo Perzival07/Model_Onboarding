@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.vscode/
+runs/
+datasets/
+yolov5/runs/
+yolov5/__pycache__/
